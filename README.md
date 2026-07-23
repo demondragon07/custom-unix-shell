@@ -76,11 +76,9 @@ twice — once per command — and uses `dup2()` so the first command's stdout
 points at the pipe's write end, and the second command's stdin points at
 the pipe's read end. The kernel handles moving bytes from one to the other.
 
-## Known limitations (good to mention in an interview — shows you understand the scope)
+## limitations 
 
 - Only a single pipe is supported (`a | b`, not `a | b | c`)
 - No support for `&&`, `||`, or background jobs (`&`)
 - No tab-completion or arrow-key history recall (readline not used)
 - No quoting/escaping — arguments are split on plain whitespace
-
-These are natural "what would you add next" answers if asked in an interview.
